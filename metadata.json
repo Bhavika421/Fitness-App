@@ -1,0 +1,6 @@
+{
+  "name": "Dr.WeightLoss",
+  "description": "AI-powered health, nutrition, fitness, and weight management tailored for Indian lifestyles and dietary habits.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
